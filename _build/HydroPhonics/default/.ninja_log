@@ -1,0 +1,13 @@
+# ninja log v7
+50	509	8189626993492189	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/pump.c.o	2ce93084fe01c661
+22	512	8189626993219843	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/adc.c.o	10569dae353e8f53
+5	518	8190326839684457	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/main.c.o	41a484142a185bcf
+63	522	8189626993632340	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/timer.c.o	1c72d7b4587c83a3
+519	1163	8190326844823011	C:/Users/Z6APT/source/repos/Hydrophonics/out/HydroPhonics/default.elf	4aff30bac88c16a5
+41	436	8190409531628810	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/main.c.o	41a484142a185bcf
+57	437	8190409531798763	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/main1.c.o	facfca3904ac977c
+27	453	8190409531500275	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/adc.c.o	10569dae353e8f53
+70	459	8190409531933833	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/pump.c.o	2ce93084fe01c661
+85	469	8190409532073999	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/timer.c.o	1c72d7b4587c83a3
+100	481	8190409532227159	CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/uart.c.o	25ba9cbfe9862dce
+481	972	8190409536035612	C:/Users/Z6APT/source/repos/Hydrophonics/out/HydroPhonics/default.elf	74edbde554e50e

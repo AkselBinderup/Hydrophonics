@@ -1,0 +1,4 @@
+C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir
+C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_image_etE57mQR.dir
+C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/edit_cache.dir
+C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/rebuild_cache.dir

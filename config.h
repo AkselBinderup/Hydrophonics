@@ -1,0 +1,22 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#ifndef F_CPU
+#define F_CPU 16000000UL
+#endif
+
+#define BAUD 9600UL
+
+#define DRY_THRESHOLD 350
+#define PUMP_ON_MS 1000
+#define SOAK_WAIT_SEC 3
+#define POLL_WAIT_MS 500
+#define ADC_SAMPLES 10
+#define ADC_SAMPLE_DELAY_MS 10
+#define MAX_DOSES 15
+#define STARTUP_WAIT_MS 1000
+#define PUMP_PIN PD2
+
+#define PUMP_CHECK_INTERVAL_MS (ADC_SAMPLES * ADC_SAMPLE_DELAY_MS)
+
+#endif

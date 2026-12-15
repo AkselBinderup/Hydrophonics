@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<project>                                  
+  <executable name="C:\Users\Z6APT\source\repos\Hydrophonics\out\HydroPhonics\default.elf">                 
+    <memory name="program">              
+      <units>bytes</units>                 
+      <length>32768</length>                 
+      <used>3305</used>                     
+      <free>29463</free>                     
+    </memory>                              
+    <memory name="data">                 
+      <units>bytes</units>                 
+      <length>2048</length>                 
+      <used>263</used>                     
+      <free>1785</free>                     
+    </memory>                              
+  </executable>                            
+</project>                                 

@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\adc.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\adc.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/adc.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/adc.c.o"
+},
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\main.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\main.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/main.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/main.c.o"
+},
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\main1.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\main1.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/main1.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/main1.c.o"
+},
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\pump.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\pump.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/pump.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/pump.c.o"
+},
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\timer.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\timer.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/timer.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/timer.c.o"
+},
+{
+  "directory": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/Z6APT/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\HydroPhonics_default_default_XC8_compile.dir\\C_\\Users\\Z6APT\\source\\repos\\Hydrophonics\\uart.c.o -c C:\\Users\\Z6APT\\source\\repos\\Hydrophonics\\uart.c",
+  "file": "C:/Users/Z6APT/source/repos/Hydrophonics/uart.c",
+  "output": "C:/Users/Z6APT/source/repos/Hydrophonics/_build/HydroPhonics/default/CMakeFiles/HydroPhonics_default_default_XC8_compile.dir/C_/Users/Z6APT/source/repos/Hydrophonics/uart.c.o"
+}
+]
